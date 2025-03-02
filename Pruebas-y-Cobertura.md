@@ -54,7 +54,3 @@ A continuación se presenta un resumen de los casos de prueba implementados para
 | Actualizar evento                                | PUT /events/{id}   | Actualización exitosa de un evento                                  | 200, objeto evento actualizado              |
 | Eliminar evento                                  | DELETE /events/{id}| Eliminación exitosa de un evento                                      | 204, sin contenido                         |
 | Verificar eliminación en cascada de usuario      | DELETE /users/{id} y GET /events/{id} | Eliminar un usuario y confirmar que sus eventos se eliminen en cascada | Evento eliminado (GET devuelve null)       |
-
----
-
-Regresa al [índice principal](../../wiki) para navegar por los demás capítulos de la documentación.

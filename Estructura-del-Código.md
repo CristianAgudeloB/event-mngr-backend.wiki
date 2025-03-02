@@ -6,8 +6,7 @@ Esta documentación describe en detalle la estructura, funcionamiento y organiza
 
 ## Índice
 
-- [Arquitectura del Proyecto](#1-arquitectura-del-proyecto)
-- [Estructura del Código](#2-estructura-del-código)
+- [Estructura del Código](#1-estructura-del-código)
    - [1. Prisma: Esquema de la Base de Datos](#1-prisma-esquema-de-la-base-de-datos)
    - [2. Controladores (Controllers)](#2-controladores-controllers)
        - [auth.controller.ts](#authcontrollerts)
@@ -28,53 +27,7 @@ Esta documentación describe en detalle la estructura, funcionamiento y organiza
 
 ---
 
-## Arquitectura del Proyecto
-
-El backend del Gestor de Eventos se ha diseñado siguiendo una arquitectura modular y escalable, separando claramente las responsabilidades de cada componente para facilitar la mantenibilidad y la evolución del sistema. A continuación, se describen las principales capas y componentes:
-
-### Capas y Componentes Principales
-
-- **Rutas (Routes):**  
-  Define los endpoints de la API y los asocia a los controladores correspondientes, permitiendo una comunicación RESTful.
-
-- **Controladores (Controllers):**  
-  Se encargan de recibir las solicitudes HTTP, delegar la lógica de negocio a los servicios y gestionar las respuestas enviadas al cliente.
-
-- **Servicios (Services):**  
-  Contienen la lógica de negocio central y se comunican con la base de datos a través de Prisma, garantizando un manejo correcto y seguro de los datos.
-
-- **Utilidades (Utils):**  
-  Incluyen funciones auxiliares para tareas comunes, como la autenticación, manejo y comparación de contraseñas.
-
-- **Middlewares:**  
-  Proveen funcionalidades transversales (por ejemplo, autenticación, validación y manejo de errores) que se aplican en todas o en algunas rutas de la aplicación.
-
-### Integración con Prisma
-
-- **Modelado de Datos:**  
-  El esquema de la base de datos se define en el archivo `schema.prisma`.
-
-- **Migraciones:**  
-  Prisma permite gestionar versiones de la base de datos de forma segura y reproducible.
-
-- **Consultas Tipadas:**  
-  Se genera un cliente que facilita la interacción con la base de datos utilizando tipado estático, reduciendo errores en tiempo de compilación.
-
-### Seguridad y Validación
-
-- **JWT (JSON Web Tokens):**  
-  Se utiliza para la autenticación y la protección de rutas, asegurando que solo usuarios autenticados puedan acceder a ciertos recursos.
-
-- **Validación OpenAPI:**  
-  Asegura que las solicitudes y respuestas cumplan con los esquemas definidos en el archivo `openapi.yaml`, facilitando la integración y documentación de la API.
-
----
-
 ## Estructura del Código
-
-Esta sección documenta cada uno de los componentes del backend del Gestor de Eventos, mostrando ejemplos de código con comentarios que explican su funcionamiento.
-
----
 
 ### 1. Prisma: Esquema de la Base de Datos
 

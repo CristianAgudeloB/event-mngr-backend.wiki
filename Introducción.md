@@ -49,7 +49,3 @@ Se trata de un proyecto que facilita la organización y visualización de evento
 
 En los siguientes apartados, profundizaremos en la arquitectura utilizada, la organización del código, los endpoints disponibles y la configuración de la base de datos, así como las pruebas para garantizar la calidad del software.
 
----
-
-Regresa al [índice principal](../../wiki) para navegar por los demás capítulos de la documentación.
-

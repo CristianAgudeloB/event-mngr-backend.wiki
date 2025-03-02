@@ -8,7 +8,7 @@ Para ejecutar las pruebas del backend, se utiliza **Jest** junto con **Supertest
 
 - **Ejecutar Pruebas:**
   ```bash
-  npm run test
+  npm test
   ```
 > **Nota:** El script `npm run test` ejecuta los archivos de prueba ubicados en la carpeta `tests/`. El reporte de cobertura mostrará qué tan bien están cubiertas las funcionalidades implementadas.
 

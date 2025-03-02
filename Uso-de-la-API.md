@@ -358,10 +358,3 @@ El archivo OpenAPI define varios **schemas** y **security schemes** reutilizable
   Define el método de autenticación basado en JWT.  
   Los clientes deben enviar el token en la cabecera `Authorization` utilizando el esquema Bearer.
 
----
-
-Con esta documentación, los desarrolladores pueden entender y utilizar la API del Gestor de Eventos, conocer los detalles de cada endpoint, cómo se estructura el esquema de datos y cómo manejar la autenticación para proteger los recursos.
-
----
-
-Regresa al [índice principal](../../wiki) para navegar por los demás capítulos de la documentación.
